@@ -1,0 +1,50 @@
+@mixin font($var, $var1, $var2, $var3) {
+    font-family: $var;
+    font-weight: $var1;
+    font-size: $var2;
+    color: $var3;
+}
+
+%font {
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 16px;
+    color: #736A6A;
+}
+
+.sec1 {
+    background-image: url(/images/Rectangle\ 31.png);
+    height: 850px;
+
+}
+
+.text1 {
+    width: 50%;
+    margin: auto;
+    padding-top: 623px;
+
+    h1 {
+        @include font("Inter", 700, 48px, white);
+        width: 50%;
+        margin: auto;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    h2 {
+        @include font("Inter", 700, 24px, white);
+        width: 50%;
+        margin: auto;
+        margin-top: 56px;
+        text-align: center;
+    }
+
+    .underline1 {
+        margin: 5px;
+        background-color: white;
+        width: 150px;
+        height: 1px;
+        color: white;
+        margin: auto;
+    }
+}

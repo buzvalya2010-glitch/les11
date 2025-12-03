@@ -1,0 +1,90 @@
+@mixin font($var, $var1, $var2, $var3) {
+    font-family: $var;
+    font-weight: $var1;
+    font-size: $var2;
+    color: $var3;
+}
+
+a {
+    text-decoration: none;
+}
+
+%font {
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 16px;
+    color: #736A6A;
+}
+
+
+.menu4 {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+
+    a {
+        @include font("Inter", 700, 20px, #736A6A);
+    }
+
+    .se4-menu-first {
+        @include font("Inter", 700, 20px, black);
+    }
+}
+
+.sec4 {
+    margin-top: 80px;
+}
+
+.catalog4 {
+    margin-top: 60px;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    justify-content: center;
+
+    .option4 {
+        width: 312px;
+        height: 483px;
+        position: relative;
+        p{
+            max-width: 310px;
+            height: 42px;
+            @include font("Inter", 400, 16px, black);
+        }
+        h1{
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+            margin-top: 6px;
+            @include font("Inter", 700, 20px, black);
+        }
+
+        .image4 {
+            width: 310px;
+            height: 400px;
+
+            img {
+                position: absolute;
+                top: 20px;
+                right: 20px;
+            }
+        }
+    }
+}
+
+.firs {
+    background-image: url(/images/1.png);
+}
+
+.seco {
+    background-image: url(/images/2.png);
+}
+
+.thir {
+    background-image: url(/images/3.png);
+}
+
+.fort {
+    background-image: url(/images/4.png);
+}

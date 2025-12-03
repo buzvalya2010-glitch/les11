@@ -1,0 +1,32 @@
+@mixin font($var, $var1, $var2, $var3) {
+    font-family: $var;
+    font-weight: $var1;
+    font-size: $var2;
+    color: $var3;
+}
+
+a {
+    text-decoration: none;
+}
+
+%font {
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 16px;
+    color: #736A6A;
+}
+
+.underhead-menu{
+    height: 50px;
+    background-color: black;
+    display: flex;
+    gap: 62px;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+    white-space: nowrap;
+    a {
+        @include font("Inter", 700, 16px, white);
+    }
+}

@@ -1,0 +1,51 @@
+@mixin font($var, $var1, $var2, $var3) {
+    font-family: $var;
+    font-weight: $var1;
+    font-size: $var2;
+    color: $var3;
+}
+
+a {
+    text-decoration: none;
+}
+
+%font {
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 16px;
+    color: #736A6A;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.head-menu {
+    display: flex;
+    gap: 30px;
+
+    a {
+        @include font("Inter", 700, 16px, #736A6A);
+    }
+
+    .head-menu-first {
+        @include font("Inter", 700, 16px, black);
+    }
+}
+
+.logo {
+    @include font("Kiwi Maru", 400, 36px, black);
+}
+
+.head-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.head-icon {
+    width: 27px;
+    height: 27px;
+}

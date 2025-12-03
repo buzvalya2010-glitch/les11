@@ -1,0 +1,303 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kiwi+Maru&display=swap");
+a {
+  text-decoration: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100px;
+}
+
+.head-menu {
+  display: flex;
+  gap: 30px;
+}
+.head-menu a {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 16px;
+  color: #736A6A;
+}
+.head-menu .head-menu-first {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 16px;
+  color: black;
+}
+
+.logo {
+  font-family: "Kiwi Maru";
+  font-weight: 400;
+  font-size: 36px;
+  color: black;
+}
+
+.head-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.head-icon {
+  width: 27px;
+  height: 27px;
+}
+
+.container {
+  margin: auto;
+  max-width: 1600px;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.underhead-menu {
+  height: 50px;
+  background-color: black;
+  display: flex;
+  gap: 62px;
+  justify-content: space-around;
+  align-items: center;
+  padding-left: 150px;
+  padding-right: 150px;
+  white-space: nowrap;
+}
+.underhead-menu a {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+}
+
+.sec1 {
+  background-image: url(/images/Rectangle\ 31.png);
+  height: 850px;
+}
+
+.text1 {
+  width: 50%;
+  margin: auto;
+  padding-top: 623px;
+}
+.text1 h1 {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 48px;
+  color: white;
+  width: 50%;
+  margin: auto;
+  white-space: nowrap;
+  text-align: center;
+}
+.text1 h2 {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 24px;
+  color: white;
+  width: 50%;
+  margin: auto;
+  margin-top: 56px;
+  text-align: center;
+}
+.text1 .underline1 {
+  margin: 5px;
+  background-color: white;
+  width: 150px;
+  height: 1px;
+  color: white;
+  margin: auto;
+}
+
+.sec2 {
+  margin-top: 90px;
+}
+.sec2 .images2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 37px;
+}
+.sec2 .images2 .left {
+  margin-right: 45px;
+}
+.sec2 .images2 .right {
+  margin-left: 45px;
+}
+
+.sec3 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 74px;
+}
+
+.block {
+  width: 310px;
+  height: 400px;
+}
+.block h1 {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 24px;
+  color: white;
+  padding-left: 20px;
+  padding-top: 25px;
+}
+.block p {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+  padding-left: 20px;
+  padding-top: 267px;
+  padding-bottom: 30px;
+}
+.block .underline3 {
+  width: 104px;
+  height: 1px;
+  background-color: white;
+  margin-top: 3px;
+  color: white;
+}
+
+.fir {
+  background-image: url(/images/Rectangle\ 38.png);
+}
+
+.sec {
+  background-image: url(/images/Rectangle\ 39.png);
+}
+
+.thi {
+  background-image: url(/images/Rectangle\ 40.png);
+}
+
+.for {
+  background-image: url(/images/Rectangle\ 41.png);
+}
+
+a {
+  text-decoration: none;
+}
+
+.menu4 {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+.menu4 a {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 20px;
+  color: #736A6A;
+}
+.menu4 .se4-menu-first {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 20px;
+  color: black;
+}
+
+.sec4 {
+  margin-top: 80px;
+}
+
+.catalog4 {
+  margin-top: 60px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+}
+.catalog4 .option4 {
+  width: 312px;
+  height: 483px;
+  position: relative;
+}
+.catalog4 .option4 p {
+  max-width: 310px;
+  height: 42px;
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: black;
+}
+.catalog4 .option4 h1 {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  margin-top: 6px;
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 20px;
+  color: black;
+}
+.catalog4 .option4 .image4 {
+  width: 310px;
+  height: 400px;
+}
+.catalog4 .option4 .image4 img {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.firs {
+  background-image: url(/images/1.png);
+}
+
+.seco {
+  background-image: url(/images/2.png);
+}
+
+.thir {
+  background-image: url(/images/3.png);
+}
+
+.fort {
+  background-image: url(/images/4.png);
+}
+
+.footer {
+  height: 249px;
+  background-color: #DED9D9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 79px;
+}
+.footer h1 {
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 20px;
+  color: black;
+}
+.footer p {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #736A6A;
+}
+.footer .logo {
+  font-family: "Kiwi Maru";
+  font-weight: 400;
+  font-size: 36px;
+  color: black;
+}
+.footer .footer-menu {
+  display: flex;
+  gap: 97px;
+  margin-left: 97px;
+}
+.footer .footer-menu .social-foot {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+.footer .footer-social {
+  margin-left: 2px;
+}
